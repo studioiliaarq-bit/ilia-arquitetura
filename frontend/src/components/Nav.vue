@@ -3,9 +3,9 @@
     <ul class="d-flex flex-column flex-lg-row justify-content-lg-center align-items-lg-center m-0 p-0 text-uppercase">
       <router-link to="/" @click="closeMenu"><li class="m-2 m-md-0">Inicio</li></router-link>  
       <router-link to="/projetos" @click="closeMenu"><li class="m-2 m-md-0 mx-lg-4">Projetos</li></router-link> 
-      <li @click="scrollToAbout">Sobre</li>   
-      <router-link to="/consultoria" @click="closeMenu"><li class="m-2 m-md-0 mx-lg-4">Consultoria</li></router-link>
-      <a class="m-2 m-md-0" @click="closeMenu" :href="whatsappLink()" target="_blank"><li>Quero um projeto</li></a>
+      <li @click="scrollToAbout" >Sobre</li>   
+      <!--<router-link to="/consultoria" @click="closeMenu"><li class="m-2 m-md-0 mx-lg-4">Consultoria</li></router-link>-->
+      <a class="m-2 m-md-0 mx-lg-4" @click="closeMenu" :href="whatsappLink()" target="_blank"><li>Quero um projeto</li></a>
     </ul>            
   </nav>  
 </template>

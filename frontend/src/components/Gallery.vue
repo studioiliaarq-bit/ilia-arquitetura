@@ -426,6 +426,38 @@ export default {
             require('@/assets/arquitetonico/6.webp'),
           ],
         },
+        {
+          name: 'Apartamento rosado',
+          description: '',
+          dayAndNight: false,
+          thumbnail: require('@/assets/apartamento-rosado/capa.webp'),
+          imagesDay: [
+            require('@/assets/apartamento-rosado/1.webp'),
+            require('@/assets/apartamento-rosado/2.webp'),
+            require('@/assets/apartamento-rosado/3.webp'),
+            require('@/assets/apartamento-rosado/4.webp'),
+            require('@/assets/apartamento-rosado/5.webp'),
+            require('@/assets/apartamento-rosado/6.webp'),
+            require('@/assets/apartamento-rosado/7.webp'),
+            require('@/assets/apartamento-rosado/8.webp'),
+            require('@/assets/apartamento-rosado/9.webp'),
+            require('@/assets/apartamento-rosado/10.webp'),
+            require('@/assets/apartamento-rosado/11.webp'),
+          ],
+          imagesNight: [
+            require('@/assets/apartamento-rosado/1.webp'),
+            require('@/assets/apartamento-rosado/2.webp'),
+            require('@/assets/apartamento-rosado/3.webp'),
+            require('@/assets/apartamento-rosado/4.webp'),
+            require('@/assets/apartamento-rosado/5.webp'),
+            require('@/assets/apartamento-rosado/6.webp'),
+            require('@/assets/apartamento-rosado/7.webp'),
+            require('@/assets/apartamento-rosado/8.webp'),
+            require('@/assets/apartamento-rosado/9.webp'),
+            require('@/assets/apartamento-rosado/10.webp'),
+            require('@/assets/apartamento-rosado/11.webp'),
+          ],
+        },
 
 
 

@@ -74,11 +74,7 @@ export default {
             require('@/assets/lavabo/2.webp'),
             require('@/assets/lavabo/3.webp')
           ],
-          imagesNight: [
-            require('@/assets/lavabo/1.webp'), 
-            require('@/assets/lavabo/2.webp'), 
-            require('@/assets/lavabo/3.webp')
-          ],
+          imagesNight: [],
         },
         {
           name: 'Banheiro oliva',
@@ -130,11 +126,7 @@ export default {
             require('@/assets/varanda-gourmet/2.webp'),
             require('@/assets/varanda-gourmet/3.webp')
           ],
-          imagesNight: [
-            require('@/assets/varanda-gourmet/1.webp'),
-            require('@/assets/varanda-gourmet/2.webp'),
-            require('@/assets/varanda-gourmet/3.webp')
-          ],
+          imagesNight: [],
         },
         {
           name: 'Casa Brisa',
@@ -144,9 +136,7 @@ export default {
           imagesDay: [
             require('@/assets/casa-brisa/1.webp'),
           ],
-          imagesNight: [
-            require('@/assets/casa-brisa/1.webp'),
-          ],
+          imagesNight: [],
         },
         {
           name: 'Apto Terra - Cozinha',
@@ -160,13 +150,7 @@ export default {
             require('@/assets/apartamento-terra/cozinha/4.webp'),
             require('@/assets/apartamento-terra/cozinha/5.webp'),
           ],
-          imagesNight: [
-            require('@/assets/apartamento-terra/cozinha/1.webp'),
-            require('@/assets/apartamento-terra/cozinha/2.webp'),
-            require('@/assets/apartamento-terra/cozinha/3.webp'),
-            require('@/assets/apartamento-terra/cozinha/4.webp'),
-            require('@/assets/apartamento-terra/cozinha/5.webp'),
-          ],
+          imagesNight: [],
         },
         {
           name: 'Apto Terra - Estar | Jantar',
@@ -181,14 +165,7 @@ export default {
             require('@/assets/apartamento-terra/sala/5.webp'),
             require('@/assets/apartamento-terra/sala/6.webp'),
           ],
-          imagesNight: [
-            require('@/assets/apartamento-terra/sala/1.webp'),
-            require('@/assets/apartamento-terra/sala/2.webp'),
-            require('@/assets/apartamento-terra/sala/3.webp'),
-            require('@/assets/apartamento-terra/sala/4.webp'),
-            require('@/assets/apartamento-terra/sala/5.webp'),
-            require('@/assets/apartamento-terra/sala/6.webp'),
-          ],
+          imagesNight: [],
         },
         {
           name: 'Apto Terra - Suíte',
@@ -199,10 +176,7 @@ export default {
             require('@/assets/apartamento-terra/suite/1.webp'),
             require('@/assets/apartamento-terra/suite/2.webp'),
           ],
-          imagesNight: [
-            require('@/assets/apartamento-terra/suite/1.webp'),
-            require('@/assets/apartamento-terra/suite/2.webp'),
-          ],
+          imagesNight: [],
         },
         {
           name: 'Banheiro Sol',
@@ -215,12 +189,7 @@ export default {
             require('@/assets/banheiro-sol/3.webp'),
             require('@/assets/banheiro-sol/4.webp'),
           ],
-          imagesNight: [
-            require('@/assets/banheiro-sol/1.webp'),
-            require('@/assets/banheiro-sol/2.webp'),
-            require('@/assets/banheiro-sol/3.webp'),
-            require('@/assets/banheiro-sol/4.webp'),
-          ],
+          imagesNight: [],
         },
         {
           name: 'Bangalô Marserra',
@@ -245,10 +214,7 @@ export default {
             require('@/assets/casa-cabana/1.webp'),
             require('@/assets/casa-cabana/2.webp'),
           ],
-          imagesNight: [
-            require('@/assets/casa-cabana/1.webp'),
-            require('@/assets/casa-cabana/2.webp'),
-          ],
+          imagesNight: [],
         },
         {
           name: 'Fachada',
@@ -278,11 +244,7 @@ export default {
             require('@/assets/area-gourmet/2.webp'),
             require('@/assets/area-gourmet/3.webp'),
           ],
-          imagesNight: [
-            require('@/assets/area-gourmet/1.webp'),
-            require('@/assets/area-gourmet/2.webp'),
-            require('@/assets/area-gourmet/3.webp'),
-          ],
+          imagesNight: [],
         },
         {
           name: 'Peônia',
@@ -299,16 +261,7 @@ export default {
             require('@/assets/peonia/7.webp'),
             require('@/assets/peonia/8.webp'),
           ],
-          imagesNight: [
-            require('@/assets/peonia/1.webp'),
-            require('@/assets/peonia/2.webp'),
-            require('@/assets/peonia/3.webp'),
-            require('@/assets/peonia/4.webp'),
-            require('@/assets/peonia/5.webp'),
-            require('@/assets/peonia/6.webp'),
-            require('@/assets/peonia/7.webp'),
-            require('@/assets/peonia/8.webp'),
-          ],
+          imagesNight: [],
         },
         {
           name: 'Apartamento',
@@ -331,22 +284,7 @@ export default {
             require('@/assets/apartamento/13.webp'),
             require('@/assets/apartamento/14.webp'),
           ],
-          imagesNight: [
-            require('@/assets/apartamento/1.webp'),
-            require('@/assets/apartamento/2.webp'),
-            require('@/assets/apartamento/3.webp'),
-            require('@/assets/apartamento/4.webp'),
-            require('@/assets/apartamento/5.webp'),
-            require('@/assets/apartamento/6.webp'),
-            require('@/assets/apartamento/7.webp'),
-            require('@/assets/apartamento/8.webp'),
-            require('@/assets/apartamento/9.webp'),
-            require('@/assets/apartamento/10.webp'),
-            require('@/assets/apartamento/11.webp'),
-            require('@/assets/apartamento/12.webp'),
-            require('@/assets/apartamento/13.webp'),
-            require('@/assets/apartamento/14.webp'),
-          ],
+          imagesNight: [],
         },
          {
           name: 'Quarto casal',
@@ -365,18 +303,7 @@ export default {
             require('@/assets/quarto-casal/9.webp'),
             require('@/assets/quarto-casal/10.webp'),
           ],
-          imagesNight: [
-            require('@/assets/quarto-casal/1.webp'),
-            require('@/assets/quarto-casal/2.webp'),
-            require('@/assets/quarto-casal/3.webp'),
-            require('@/assets/quarto-casal/4.webp'),
-            require('@/assets/quarto-casal/5.webp'),
-            require('@/assets/quarto-casal/6.webp'),
-            require('@/assets/quarto-casal/7.webp'),
-            require('@/assets/quarto-casal/8.webp'),
-            require('@/assets/quarto-casal/9.webp'),
-            require('@/assets/quarto-casal/10.webp'),
-          ],
+          imagesNight: [],
         },
         {
           name: 'Banheiro',
@@ -393,16 +320,7 @@ export default {
             require('@/assets/banheiro/7.webp'),
             require('@/assets/banheiro/8.webp'),
           ],
-          imagesNight: [
-            require('@/assets/banheiro/1.webp'),
-            require('@/assets/banheiro/2.webp'),
-            require('@/assets/banheiro/3.webp'),
-            require('@/assets/banheiro/4.webp'),
-            require('@/assets/banheiro/5.webp'),
-            require('@/assets/banheiro/6.webp'),
-            require('@/assets/banheiro/7.webp'),
-            require('@/assets/banheiro/8.webp'),
-          ],
+          imagesNight: [],
         },
         {
           name: 'Casa claraboia',
@@ -417,14 +335,7 @@ export default {
             require('@/assets/arquitetonico/5.webp'),
             require('@/assets/arquitetonico/6.webp'),
           ],
-          imagesNight: [
-            require('@/assets/arquitetonico/1.webp'),
-            require('@/assets/arquitetonico/2.webp'),
-            require('@/assets/arquitetonico/3.webp'),
-            require('@/assets/arquitetonico/4.webp'),
-            require('@/assets/arquitetonico/5.webp'),
-            require('@/assets/arquitetonico/6.webp'),
-          ],
+          imagesNight: [],
         },
         {
           name: 'Apartamento rosado',
@@ -444,24 +355,9 @@ export default {
             require('@/assets/apartamento-rosado/10.webp'),
             require('@/assets/apartamento-rosado/11.webp'),
           ],
-          imagesNight: [
-            require('@/assets/apartamento-rosado/1.webp'),
-            require('@/assets/apartamento-rosado/2.webp'),
-            require('@/assets/apartamento-rosado/3.webp'),
-            require('@/assets/apartamento-rosado/4.webp'),
-            require('@/assets/apartamento-rosado/5.webp'),
-            require('@/assets/apartamento-rosado/6.webp'),
-            require('@/assets/apartamento-rosado/7.webp'),
-            require('@/assets/apartamento-rosado/8.webp'),
-            require('@/assets/apartamento-rosado/9.webp'),
-            require('@/assets/apartamento-rosado/10.webp'),
-            require('@/assets/apartamento-rosado/11.webp'),
-          ],
+          imagesNight: [],
         },
 
-
-
-        
       ];
 
       projects.reverse();
@@ -469,6 +365,13 @@ export default {
       this.totalProjects = projects.length;
       this.projects = projects;
       return projects
+    },
+    handlingImagesNight() {
+      this.projects.forEach(project => {
+        if (project.dayAndNight === false || project.imagesNight.length === 0) {
+          project.imagesNight = [...project.imagesDay];
+        }
+      });
     },
     showMoreProjects() {
       const numberVisibleProjects = 6;
@@ -514,7 +417,9 @@ export default {
     
   },
   mounted() {
-    this.createProjects();    
+    
+    this.createProjects(); 
+    this.handlingImagesNight();   
     this.handleShowMoreButton();  
     this.scrollToTop();   
   }
